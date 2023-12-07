@@ -5,6 +5,6 @@ The Plugin Developer Handbook covers a variety of topics — everything from wha
 ## Why We Make Plugins
 If there’s one cardinal rule in Faveo development, it’s this: Don’t touch Faveo core. This means that you don’t edit core Faveo files to add functionality to your site. This is because Faveo overwrites core files with each update. Any functionality you want to add or modify should be done using plugins.
 
-Favei plugins can be as simple or as complicated as you need them to be, depending on what you want to do. The simplest plugin is a single PHP file. The [Faveo Sample Plugin Template](https://github.com/ladybirdweb/Faveo-Plugin-Template/wiki/Faveo-Plugin-creation-guide-%E2%80%90-Faveo-Helpdesk-Community) plugin is an example of such a plugin.
+Favei plugins can be as simple or as complicated as you need them to be, depending on what you want to do. The [Faveo Sample Plugin Template](https://github.com/ladybirdweb/Faveo-Plugin-Template/wiki/Faveo-Plugin-creation-guide-%E2%80%90-Faveo-Helpdesk-Community) plugin is an example of a simple plugin.
 
 Plugins allow you to greatly extend the functionality of Faveo without touching Faveo core itself.
